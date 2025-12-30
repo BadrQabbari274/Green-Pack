@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"green-pack-fb","appId":"1:662917993166:android:7b06fc73075bfa6f74f69f","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"green-pack-fb","configurations":{"android":"1:662917993166:android:7b06fc73075bfa6f74f69f","web":"1:662917993166:web:b1ee1449c79b640074f69f"}}}}}}

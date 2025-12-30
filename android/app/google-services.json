@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "662917993166",
+    "firebase_url": "https://green-pack-fb-default-rtdb.firebaseio.com",
+    "project_id": "green-pack-fb",
+    "storage_bucket": "green-pack-fb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:662917993166:android:7b06fc73075bfa6f74f69f",
+        "android_client_info": {
+          "package_name": "com.example.green_pack_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADGU0zji9uK0k1vcFbu66xuY4FMEuS_5U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
